@@ -64,22 +64,6 @@ Azure Synapse Analytics provides the SQL serving layer.
 
 Power BI consumes the curated data for reporting.
 
-## 📂 Repository Structure
-
-...
-
-## 🧪 Data Quality
-
-...
-
-## 📊 Results
-
-...
-
-## 📸 Screenshots
-
-...
-
 ## 🚀 Key Learnings
 
 - Azure Data Factory orchestration
